@@ -1,7 +1,7 @@
 # mjpgo
 
 A lightning fast MJPEG streaming tool for Linux. Captures video from V4L2 devices and streams over UDP. Made for compute-constrained embedded devices.
-** Adapted from and originally developed for [my underwater robotics team](https://github.com/CoralCrusaders/rov-26) **
+**Adapted from and originally developed for [my underwater robotics team](https://github.com/CoralCrusaders/rov-26)**
 
 ## Features
 
